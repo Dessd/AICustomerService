@@ -1,0 +1,197 @@
+[
+  {
+    "id": "B09XYZ1234",
+    "name": "Sony WH-1000XM5 无线降噪耳机",
+    "brand": "Sony",
+    "category": "耳机",
+    "price": 2499.00,
+    "original_price": 2999.00,
+    "rating": 4.7,
+    "review_count": 12580,
+    "description": "旗舰级主动降噪，30小时续航，多点连接，LDAC高解析音频",
+    "features": [
+      "行业领先主动降噪",
+      "30小时超长续航",
+      "LDAC高解析音频",
+      "多设备同时连接",
+      "250g轻量设计"
+    ],
+    "specs": {
+      "重量": "250g",
+      "续航": "30小时",
+      "降噪": "主动降噪(ANC)",
+      "蓝牙": "5.2",
+      "接口": "USB-C",
+      "频响": "4Hz-40kHz"
+    },
+    "stock": 156,
+    "seller": "Sony官方旗舰店",
+    "keywords": ["降噪", "无线", "头戴式", "蓝牙", "音乐", "通勤"]
+  },
+  {
+    "id": "B09XYZ5678",
+    "name": "AirPods Pro 2",
+    "brand": "Apple",
+    "category": "耳机",
+    "price": 1899.00,
+    "original_price": 1999.00,
+    "rating": 4.8,
+    "review_count": 25600,
+    "description": "自适应降噪，个性化空间音频，MagSafe充电",
+    "features": [
+      "自适应降噪",
+      "空间音频",
+      "MagSafe充电",
+      "IPX4防水",
+      "触控操作"
+    ],
+    "specs": {
+      "重量": "5.3g(单只)",
+      "续航": "6h+30h(充电盒)",
+      "降噪": "自适应ANC",
+      "蓝牙": "5.3",
+      "防水": "IPX4"
+    },
+    "stock": 320,
+    "seller": "Apple官方旗舰店",
+    "keywords": ["降噪", "入耳式", "苹果", "无线", "运动"]
+  },
+  {
+    "id": "B09XYZ9012",
+    "name": "JBL Tune 760NC 无线降噪耳机",
+    "brand": "JBL",
+    "category": "耳机",
+    "price": 499.00,
+    "original_price": 699.00,
+    "rating": 4.4,
+    "review_count": 8200,
+    "description": "主动降噪，50小时续航，可折叠设计，JBL纯正低音",
+    "features": [
+      "主动降噪",
+      "50小时超长续航",
+      "可折叠便携设计",
+      "JBL纯正低音",
+      "多点连接"
+    ],
+    "specs": {
+      "重量": "220g",
+      "续航": "50小时",
+      "降噪": "主动降噪(ANC)",
+      "蓝牙": "5.0",
+      "接口": "USB-C"
+    },
+    "stock": 450,
+    "seller": "JBL官方旗舰店",
+    "keywords": ["降噪", "无线", "头戴式", "便宜", "性价比", "低音"]
+  },
+  {
+    "id": "B09XYZ3456",
+    "name": "Bose QuietComfort Ultra 降噪耳机",
+    "brand": "Bose",
+    "category": "耳机",
+    "price": 2999.00,
+    "rating": 4.9,
+    "review_count": 5600,
+    "description": "世界级消噪技术，沉浸式空间音频，CustomTune个性化调音",
+    "features": [
+      "世界级消噪",
+      "沉浸式空间音频",
+      "CustomTune个性化调音",
+      "24小时续航",
+      "豪华舒适耳垫"
+    ],
+    "specs": {
+      "重量": "250g",
+      "续航": "24小时",
+      "降噪": "世界级消噪",
+      "蓝牙": "5.3",
+      "接口": "USB-C"
+    },
+    "stock": 88,
+    "seller": "Bose官方旗舰店",
+    "keywords": ["降噪", "无线", "头戴式", "高端", "音质", "舒适"]
+  },
+  {
+    "id": "B09XYZ7890",
+    "name": "Anker Soundcore Liberty 4 NC 降噪耳机",
+    "brand": "Anker",
+    "category": "耳机",
+    "price": 399.00,
+    "original_price": 499.00,
+    "rating": 4.3,
+    "review_count": 15800,
+    "description": "98.5%降噪深度，LDAC高清音频，10小时单次续航",
+    "features": [
+      "98.5%降噪深度",
+      "LDAC高清音频",
+      "10小时单次续航",
+      "无线充电",
+      "6麦克风通话降噪"
+    ],
+    "specs": {
+      "重量": "5.8g(单只)",
+      "续航": "10h+40h(充电盒)",
+      "降噪": "自适应ANC",
+      "蓝牙": "5.3",
+      "防水": "IPX4"
+    },
+    "stock": 680,
+    "seller": "Anker官方旗舰店",
+    "keywords": ["降噪", "入耳式", "便宜", "性价比", "无线充电"]
+  },
+  {
+    "id": "B09XYZ1111",
+    "name": "Samsung Galaxy S24 Ultra 手机",
+    "brand": "Samsung",
+    "category": "手机",
+    "price": 8999.00,
+    "original_price": 9999.00,
+    "rating": 4.6,
+    "review_count": 3200,
+    "description": "钛金属框架，2亿像素摄像头，Galaxy AI智能功能",
+    "features": [
+      "钛金属框架",
+      "2亿像素主摄",
+      "Galaxy AI",
+      "S Pen手写笔",
+      "6.8英寸AMOLED屏幕"
+    ],
+    "specs": {
+      "屏幕": "6.8英寸 Dynamic AMOLED 2X",
+      "处理器": "骁龙8 Gen 3",
+      "内存": "12GB",
+      "存储": "256GB/512GB/1TB",
+      "电池": "5000mAh"
+    },
+    "stock": 120,
+    "seller": "Samsung官方旗舰店",
+    "keywords": ["手机", "三星", "旗舰", "拍照", "AI"]
+  },
+  {
+    "id": "B09XYZ2222",
+    "name": "Xiaomi 14 Ultra 手机",
+    "brand": "Xiaomi",
+    "category": "手机",
+    "price": 5999.00,
+    "rating": 4.5,
+    "review_count": 8900,
+    "description": "徕卡光学Summilux镜头，1英寸大底传感器，骁龙8 Gen 3",
+    "features": [
+      "徕卡光学镜头",
+      "1英寸大底传感器",
+      "骁龙8 Gen 3",
+      "90W有线快充",
+      "50W无线快充"
+    ],
+    "specs": {
+      "屏幕": "6.73英寸 AMOLED",
+      "处理器": "骁龙8 Gen 3",
+      "内存": "12GB/16GB",
+      "存储": "256GB/512GB",
+      "电池": "5300mAh"
+    },
+    "stock": 200,
+    "seller": "小米官方旗舰店",
+    "keywords": ["手机", "小米", "拍照", "徕卡", "性价比"]
+  }
+]
